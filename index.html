@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LudoClash for Android</title>
+<meta name="description" content="Download LudoClash, a free Ludo game for Android. Play online with friends, talk in the room, or play the computer.">
+<meta property="og:title" content="LudoClash for Android">
+<meta property="og:description" content="Free Ludo game. Download it, then join your friend's room with a code.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abhinavkunnummal.github.io/LudoClash-Download/">
+<meta property="og:image" content="https://abhinavkunnummal.github.io/LudoClash-Download/img/icon.png">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Title;src:url(fonts/NotoSerif-Bold.ttf);font-weight:700;font-display:swap}
+:root{color-scheme:dark;--wood:#2b1710;--felt:#0f3f2e;--ink:#fdf3e2;--soft:#e2cdb4;--gold:#f0b43c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wood);color:var(--ink);font:17px/1.55 "Noto Sans",Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Title,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+p{margin:0 0 14px;max-width:60ch}a{color:var(--gold)}
+.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}
+.in{max-width:1120px;margin:auto}
+.hero{background:repeating-linear-gradient(90deg,#0000 0 118px,#1a0c0755 118px 121px),radial-gradient(90% 90% at 70% 20%,#7a452c,#3a2016 70%,var(--wood))}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.brand{display:flex;gap:14px;align-items:center;font-weight:600;margin-bottom:26px}
+.brand img{width:60px;border-radius:14px;box-shadow:0 4px 12px #0008}
+.lead{font-size:19px;margin:18px 0 26px}
+.get{display:inline-flex;flex-direction:column;align-items:center;background:linear-gradient(#ffd166,#e59a1f);color:#2b1503;text-decoration:none;font-weight:700;font-size:21px;line-height:1.3;padding:14px 34px;border-radius:14px;box-shadow:0 5px 0 #8f5508,0 14px 26px #0007}
+.get small{font-size:14px;font-weight:500}
+.get:hover{filter:brightness(1.06)}.get:active{transform:translateY(3px);box-shadow:0 2px 0 #8f5508}
+a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.note{margin-top:24px;font-size:15px;color:var(--soft)}
+.ios{background:#fdf3e2;color:#2b1503;border-radius:10px;padding:10px 14px;margin-bottom:18px}
+.phones{display:flex;justify-content:center;align-items:center}
+.ph{display:block;width:min(250px,48%);height:auto;border:7px solid #120a07;border-radius:28px;box-shadow:0 0 0 1.5px #a9825f,0 22px 40px #000a}
+.phones .ph:first-child{transform:rotate(-5deg);z-index:1}.phones .ph:last-child{transform:translate(-14px,28px) rotate(5deg)}
+.felt{background:radial-gradient(80% 120% at 30% 0,#1a6146,var(--felt))}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px)}
+ol{margin:0;padding-left:1.3em}li{margin-bottom:12px;padding-left:6px}li::marker{color:var(--gold);font-weight:700}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+figure{margin:0;text-align:center}figure .ph{width:min(260px,100%);margin:0 auto 18px}
+figcaption b{display:block;font-size:19px}
+.qa{border-top:1px solid #ffffff26}summary{cursor:pointer;padding:15px 0;font-weight:600;font-size:18px}
+.qa:last-of-type{border-bottom:1px solid #ffffff26}
+footer{color:var(--soft);font-size:15px;background:#1b0e09}
+@media(max-width:760px){.hero .in,.steps{grid-template-columns:minmax(0,1fr)}.phones{padding-bottom:30px}.get{width:100%}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding:4px 18px 12px;gap:20px}figure{flex:0 0 72%;scroll-snap-align:center}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<div>
+<div class="brand"><img src="img/icon.png" alt="" width="60" height="60"><span>LudoClash<br>Malabar Pixel Studios</span></div>
+<h1>Play Ludo online with your friends</h1>
+<p class="lead">Make a room, share the code and roll. Talk to each other while you play.</p>
+<p class="ios" id="ios" hidden>LudoClash is for Android phones only. It can't be installed on an iPhone or iPad.</p>
+<a class="get" href="https://github.com/Abhinavkunnummal/LudoClash-Download/releases/latest/download/LudoClash.apk">Download for Android<small>Free, about 40 MB</small></a>
+<p class="note">Version 1.3.1. Needs Android 8 or newer.</p>
+</div>
+<div class="phones"><img class="ph" src="img/home.webp" width="360" height="780" alt="LudoClash home screen with Play online, Play vs computer and Pass and play"><img class="ph" src="img/voice.webp" width="360" height="780" alt="A two-player match with microphone and speaker buttons"></div>
+</div></header>
+<main>
+<section class="band felt"><div class="in steps">
+<div><h2>Install it</h2><ol>
+<li>Tap <b>Download for Android</b>. If your phone says the file might be harmful, that's its usual message for apps from outside the Play Store.</li>
+<li>Open the downloaded file, <b>LudoClash.apk</b>.</li>
+<li>If your phone asks, allow your browser to install apps, then go back.</li>
+<li>Tap <b>Install</b>, then <b>Open</b>.</li></ol></div>
+<div><h2>Join your friends</h2><ol>
+<li>Wait for the green <b>Online</b> dot. The first start can take about a minute.</li>
+<li>Tap <b>Play online</b>.</li>
+<li>One person taps <b>Create a room</b> and shares the code.</li>
+<li>Everyone else taps <b>Join a room</b> and types it.</li></ol></div>
+</div></section>
+<section class="band"><div class="in"><h2>What's in the game</h2><div class="shots">
+<figure><img class="ph" src="img/voice.webp" loading="lazy" width="360" height="780" alt="A match with a reaction on the board"><figcaption><b>Voice and reactions</b>Talk in rooms you make with friends.</figcaption></figure>
+<figure><img class="ph" src="img/powers.webp" loading="lazy" width="360" height="780" alt="A match with power badges along the path"><figcaption><b>Powers on the path</b>Land on one to collect it.</figcaption></figure>
+<figure><img class="ph" src="img/styles.webp" loading="lazy" width="360" height="780" alt="A match on the green Kerala festival board"><figcaption><b>Boards, dice and pawns</b>Change how your table looks.</figcaption></figure>
+</div></div></section>
+<section class="band felt"><div class="in"><h2>Questions</h2>
+<details class="qa"><summary>Can I play without internet?</summary><p>Yes. Play the computer, pass one phone around, or connect phones on the same Wi‑Fi.</p></details>
+<details class="qa"><summary>How do I get a newer version?</summary><p>Uninstall the old one, then download it again here. Uninstalling erases your coins and progress.</p></details>
+<details class="qa"><summary>Why does it ask for the microphone?</summary><p>Only for talking in friends' rooms and Wi‑Fi games. It starts off, and your phone asks the first time you tap the mic. The game doesn't record your voice.</p></details>
+<details class="qa"><summary>Which languages does it have?</summary><p>English, Malayalam and Hindi.</p></details>
+</div></section>
+</main>
+<footer class="band"><div class="in">LudoClash by Malabar Pixel Studios. Roll. Rise. Rule.</div></footer>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1))document.getElementById('ios').hidden=false</script>
+</body>
+</html>
